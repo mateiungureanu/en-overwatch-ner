@@ -30,4 +30,33 @@ for ent in doc.ents:
 
 ## Training
 
-Version 1.0.0 of this model was trained using automatically annotated Overwatch patch notes changes using distant supervision. The pipeline is detailed at https://github.com/mateiungureanu/netpatch.
+This model was trained using automatically annotated Overwatch patch notes changes using distant supervision. The full machine learning pipeline and dataset are open-source and available in the [NetPatch repository](https://github.com/mateiungureanu/netpatch/tree/main/ml_pipeline).
+
+Version 1.0.0 was trained without any human intervention in the dataset.
+
+## Performance & Accuracy
+ 
+The model's accuracy is tested in two stages: during training (against a held-back portion of the training data), and after training (against unseen data).
+
+<!-- Use details for previous versions -->
+<!-- <details>
+  <summary><strong>Version 1.0.0 Scores</strong></summary> -->
+
+### Validation Set
+*Overall F1-Score: 97.86%*
+
+| Entity | Precision (%) | Recall (%) | F1 Score (%) |
+|--------|--------------|------------|--------------|
+| **HERO** | 100.00 | 99.74 | 99.87 |
+| **ABILITY** | 96.67 | 97.60 | 97.13 |
+| **STAT** | 95.55 | 96.33 | 95.93 |
+
+### Evaluation Set
+
+| Entity | Precision (%) | Recall (%) | F1 Score (%) |
+|--------|--------------|------------|--------------|
+| **HERO** | 90.15 | 84.72 | 87.35 |
+| **ABILITY** | 84.38 | 92.57 | 88.28 |
+| **STAT** | 75.25 | 75.25 | 75.25 |
+
+<!-- </details> -->
