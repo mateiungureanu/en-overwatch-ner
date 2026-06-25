@@ -1,5 +1,10 @@
 ﻿# en_overwatch_ner
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat&logo=spacy&logoColor=white)](https://spacy.io/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![RoBERTa](https://img.shields.io/badge/RoBERTa-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/)
+
 A custom NER model built with spaCy and RoBERTa, specifically trained to extract Overwatch entities.
 
 ## Installation
