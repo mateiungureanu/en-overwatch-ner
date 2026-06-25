@@ -28,6 +28,12 @@ for ent in doc.ents:
     print(f"Entity: {ent.text} | Label: {ent.label_}")
 ```
 
+## Architecture Configuration
+The neural network architecture and hyperparameters were defined using the official spaCy quickstart configuration for a NER pipeline optimized for accuracy and with access to a GPU:
+```bash
+python -m spacy init config config.cfg --lang en --pipeline ner --optimize accuracy --gpu
+```
+
 ## Training
 
 This model was trained using automatically annotated Overwatch patch notes changes using distant supervision. The full machine learning pipeline and dataset are open-source and available in the [NetPatch repository](https://github.com/mateiungureanu/netpatch/tree/main/ml_pipeline).
